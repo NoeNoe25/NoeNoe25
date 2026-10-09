@@ -25,7 +25,7 @@ I build things where AI meets hardware: edge computer vision, TinyML, and robots
 
 **AI/ML:** Python · PyTorch · TensorFlow/Keras · scikit-learn · OpenCV · YOLO · Edge Impulse · LLMs & RAG
 **Robotics & embedded:** C/C++ · Arduino · STM32 · ROS/ROS2 · ABB RobotStudio · MATLAB · NVIDIA Jetson
-**Web & app:** JavaScript · React · Next.js · Tailwind · Flask/FastAPI · Kotlin/Jetpack Compose · Figma
+**Web & app:** JavaScript · React · Next.js · Tailwind · Flask/FastAPI · Figma
 
 <!-- Optional: uncomment for an auto-updating stats card
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoeNoe25&layout=compact&hide_border=true" height="150" />
