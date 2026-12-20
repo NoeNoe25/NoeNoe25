@@ -16,7 +16,7 @@ I build things where AI meets hardware: robot learning, edge computer vision, Ti
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [G1 Humanoid Dance Imitation](https://github.com/NoeNoe25/g1-dance-imitation) | RL motion-tracking policy that makes a Unitree G1 humanoid imitate a 22.4 s dance in MuJoCo. 91.21/100 on the official practice evaluator (Cloud11 Bangkok Robot Coding Competition 2026, team project) | Python, PyTorch, PPO, MuJoCo, ONNX |
-| [Autonomous Mobile Robot (ROS 2)](https://github.com/NoeNoe25/ired_ws) | Robot that navigates a RefBox-scored field with Nav2, finds machines by their ArUco markers, and reports them over MQTT (course team project) | ROS 2, Nav2, OpenCV, MQTT, Python |
+| [Omnidirectional Mobile Robot (ROS 2)](https://github.com/NoeNoe25/ired_ws) | Four-wheel omni robot that navigates a RefBox-scored field with Nav2, finds machines by their ArUco markers, and reports them over MQTT (course team project) | ROS 2, Nav2, OpenCV, MQTT, Python |
 | [TinyML Machine Failure Detection](https://github.com/NoeNoe25/tinyml-machine-failure-detection) | Detects which machine, normal vs. failure, and motor speed from vibration, fully on an Arduino Nano 33 BLE Sense. 97.56% test accuracy, ~1 ms inference | Edge Impulse, Arduino, C++ |
 | [Barcode Detection System](https://github.com/NoeNoe25/Barcode-Detection-System) | Windows app that reads serial and part numbers from NVIDIA Jetson Nano packaging with OpenCV preprocessing and OCR | C#, Windows Forms, OpenCV, Tesseract |
 | [Medist (CMKL Hackathon)](https://github.com/NoeNoe25/CMKL_Hackathon) | Thai-language healthcare assistant prototype: hybrid RAG medical Q&A with the Typhoon LLM | Python, Typhoon LLM, RAG, Flask, React |
